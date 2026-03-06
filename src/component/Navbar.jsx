@@ -5,12 +5,12 @@ import { Link } from "react-router-dom";
 const Navbar = () => {
   return (
     <nav className="w-full px-4 sm:px-8 md:px-12 py-4 flex items-center justify-between">
-      {/* Logo */}
+      
       <Link to="/" className="flex items-center">
         <img src={logo} alt="Logo" className="h-8 sm:h-10" />
       </Link>
 
-      {/* Actions */}
+  
       <div className="flex items-center gap-4 sm:gap-6">
         <Link
           to="/login"
